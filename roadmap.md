@@ -1,0 +1,4 @@
+- [x] Replace the home placeholder with Abhilasha Malik's complete portfolio.
+- [x] Add structured project, experience, skills, education, and contact content.
+- [x] Apply the requested editorial pastel design and accessible navigation/interactions.
+- [x] Verify desktop/mobile rendering, case-study details, metadata, tests, and build logs.
