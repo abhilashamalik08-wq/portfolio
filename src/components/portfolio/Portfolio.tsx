@@ -175,16 +175,13 @@ function Hero() {
   return (
     <section className="hero-section" id="home">
       <div className="hero-inner">
-        <div className="hero-topline">
-          <span className="eyebrow hero-eyebrow">Personal portfolio / 2026</span>
-          <Sparkles aria-hidden="true" className="hero-top-sparkle" />
-        </div>
-
-        <div className="hero-title-wrap">
-          <h1 className="hero-title">portfolio</h1>
-          <p className="hero-signature">Abhilasha Malik</p>
-          <Sparkles aria-hidden="true" className="hero-sparkle hero-sparkle-one" />
-          <Sparkles aria-hidden="true" className="hero-sparkle hero-sparkle-two" />
+        <div className="hero-stage">
+          <div className="hero-title-wrap">
+            <h1 className="hero-title">portfolio</h1>
+            <p className="hero-signature">Abhilasha Malik</p>
+            <Sparkles aria-hidden="true" className="hero-sparkle hero-sparkle-one" />
+            <Sparkles aria-hidden="true" className="hero-sparkle hero-sparkle-two" />
+          </div>
         </div>
 
         <div className="hero-bottom">
@@ -200,7 +197,11 @@ function Hero() {
                 <Mail aria-hidden="true" /> Email
               </a>
             </Button>
-            <LinkedInPlaceholder compact />
+            <Button asChild className="hero-contact-link" size="sm" variant="ghost">
+              <a href={contactDetails.linkedin} rel="noopener noreferrer" target="_blank">
+                <Linkedin aria-hidden="true" /> LinkedIn
+              </a>
+            </Button>
             <Button asChild className="hero-contact-link hero-scroll-link" size="sm" variant="ghost">
               <a href="#about">
                 Scroll to explore <ArrowDown aria-hidden="true" />
@@ -606,19 +607,19 @@ function Contact() {
             <span className="contact-value"><small>Phone</small>{contactDetails.phone}</span>
             <ArrowUpRight aria-hidden="true" className="contact-arrow" />
           </a>
-          <div className="contact-row contact-row-placeholder" aria-label={`LinkedIn: ${contactDetails.linkedin}`}>
+          <a
+            className="contact-row"
+            href={contactDetails.linkedin}
+            rel="noopener noreferrer"
+            target="_blank"
+          >
             <span className="contact-icon"><Linkedin aria-hidden="true" /></span>
-            <span className="contact-value"><small>LinkedIn</small>{contactDetails.linkedin}</span>
-            <Button
-              className="contact-placeholder-button"
-              disabled
-              size="sm"
-              title="Add your LinkedIn profile URL to activate this link"
-              variant="outline"
-            >
-              URL needed
-            </Button>
-          </div>
+            <span className="contact-value">
+              <small>LinkedIn</small>
+              {contactDetails.linkedinDisplay}
+            </span>
+            <ArrowUpRight aria-hidden="true" className="contact-arrow" />
+          </a>
           <Button asChild className="contact-cta" size="lg">
             <a href={`mailto:${contactDetails.email}`}>
               Get in touch <ArrowRight aria-hidden="true" />
@@ -635,16 +636,6 @@ function Contact() {
         </div>
       </footer>
     </section>
-  );
-}
-
-function LinkedInPlaceholder({ compact = false }: { compact?: boolean }) {
-  return (
-    <span className={`linkedin-placeholder${compact ? " linkedin-placeholder-compact" : ""}`}>
-      <Linkedin aria-hidden="true" />
-      <span>LinkedIn</span>
-      {!compact && <small>{contactDetails.linkedin}</small>}
-    </span>
   );
 }
 

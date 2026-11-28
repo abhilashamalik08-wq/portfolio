@@ -296,5 +296,6 @@ export const portfolioHighlights = [
 export const contactDetails = {
   email: "abhilashamalik08@gmail.com",
   phone: "+91 8800432806",
-  linkedin: "Profile URL to be added",
+  linkedin: "https://www.linkedin.com/in/abhilasha-malik-811b19250/",
+  linkedinDisplay: "linkedin.com/in/abhilasha-malik-811b19250",
 } as const;
