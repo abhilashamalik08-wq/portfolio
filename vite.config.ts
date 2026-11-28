@@ -50,7 +50,7 @@ export default defineConfig(({ mode }) => {
         },
       }),
       viteReact(),
-      nitro(),
+      nitro({ compressPublicAssets: true }),
     ],
   };
 });
