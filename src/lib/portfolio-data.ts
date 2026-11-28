@@ -134,6 +134,22 @@ export const caseStudies = [
   },
 ] as const satisfies readonly CaseStudy[];
 
+export const projectsContent = {
+  eyebrow: "Selected work",
+  heading: { lead: "Good ideas. Thoughtful strategy. Meaningful", highlight: "impact." },
+  intro:
+    "A selection of independent marketing engagements across different industries, audiences, and business objectives.",
+  cta: "Explore case study",
+  hoverLabel: "View case study",
+};
+
+export const expertiseContent = {
+  eyebrow: "What I do",
+  heading: { lead: "What I bring to the", highlight: "table." },
+  intro:
+    "From understanding audiences to executing ideas, I work across the complete marketing journey.",
+} as const;
+
 export const expertiseAreas = [
   {
     number: "01",
@@ -141,6 +157,7 @@ export const expertiseAreas = [
     description:
       "Building meaningful brand communication through brand positioning, marketing strategy, competitor research, consumer behaviour understanding, and campaign planning.",
     motif: "strategy",
+    tags: ["Brand positioning", "Competitor research", "Campaign planning"],
   },
   {
     number: "02",
@@ -148,6 +165,7 @@ export const expertiseAreas = [
     description:
       "Managing digital presence through social media strategy, content planning, platform management, audience engagement, and promotional marketing.",
     motif: "digital",
+    tags: ["Social strategy", "Content calendars", "Audience engagement"],
   },
   {
     number: "03",
@@ -155,6 +173,7 @@ export const expertiseAreas = [
     description:
       "Translating brand objectives into engaging content through storytelling, copywriting, content development, short-form video concepts, and creative campaign execution.",
     motif: "creative",
+    tags: ["Storytelling", "Copywriting", "Short-form video"],
   },
   {
     number: "04",
@@ -162,8 +181,19 @@ export const expertiseAreas = [
     description:
       "Bringing a data-driven perspective to marketing through performance tracking, customer experience analysis, data interpretation, and business analytics.",
     motif: "analytics",
+    tags: ["Performance tracking", "Power BI", "CX analysis"],
   },
 ] as const;
+
+export const experienceContent = {
+  eyebrow: "Professional experience",
+  heading: { lead: "My professional", highlight: "journey." },
+  intro: "Experiences that shaped the way I think, communicate, and approach marketing.",
+  currentLabel: "Now",
+  previewCount: 4,
+  showMoreLabel: "Show all",
+  showLessLabel: "Show less",
+};
 
 export const experience = [
   {
@@ -199,6 +229,14 @@ export const experience = [
     ],
   },
 ] as const;
+
+export const skillsContent = {
+  eyebrow: "Skills & tools",
+  heading: { lead: "My creative", highlight: "toolkit." },
+  intro: "A mix of strategic thinking, hands-on creative work, and analytical tools.",
+  toolsEyebrow: "Tools & platforms",
+  toolsIntro: "Tools I use to plan, create, and understand the work.",
+};
 
 export const competencyGroups = [
   {
@@ -258,6 +296,12 @@ export const tools = [
   "CRM Systems",
 ] as const;
 
+export const educationContent = {
+  eyebrow: "Education & certification",
+  heading: { lead: "Learning never", highlight: "stops." },
+  certificationLabel: "Certification",
+};
+
 export const education = [
   {
     institution: "Institute of Management Technology (IMT), Centre for Distance Learning",
@@ -293,9 +337,94 @@ export const portfolioHighlights = [
   "Business Analytics",
 ] as const;
 
+export const heroContent = {
+  availability: "Open to marketing roles & freelance projects",
+  firstName: "Abhilasha",
+  lastName: "Malik",
+  role: "Marketing Professional",
+  rotatingFocus: ["brand strategy", "social content", "campaigns", "audience insights"],
+  statement:
+    "I turn audience understanding into meaningful brand communication — blending creative content with data-driven thinking to help brands get noticed and grow.",
+  location: "Delhi NCR, India",
+  stats: [
+    { value: "3+", label: "Industries served" },
+    { value: "4", label: "Brands managed" },
+    { value: "87%", label: "PGDM · Business Analytics" },
+  ],
+  marquee: [
+    "Brand Strategy",
+    "Social Media Management",
+    "Content Planning",
+    "Campaign Execution",
+    "Paid Social",
+    "Consumer Insights",
+    "Copywriting",
+    "Business Analytics",
+  ],
+} as const;
+
+export const aboutContent = {
+  eyebrow: "A little about me",
+  heading: { lead: "Creativity meets", highlight: "strategy." },
+  intro:
+    "I'm a marketing professional who brings together creativity, consumer understanding, and business thinking to build meaningful brand communication.",
+  paragraphs: [
+    [
+      { text: "Through my work across different industries, I've developed experience in " },
+      { text: "content strategy, campaign ideation, creative execution", mark: true },
+      { text: ", and audience engagement. My academic background in " },
+      { text: "Business Analytics", mark: true },
+      { text: " has also strengthened my ability to approach marketing decisions with a " },
+      { text: "data-driven mindset", mark: true },
+      { text: "." },
+    ],
+    [
+      { text: "I enjoy understanding " },
+      { text: "what audiences connect with", mark: true },
+      {
+        text: ", translating business offerings into relevant communication, and building marketing strategies that support ",
+      },
+      { text: "larger business goals", mark: true },
+      { text: "." },
+    ],
+  ],
+  facts: [
+    { icon: "location", label: "Based in", value: "Delhi NCR, India" },
+    { icon: "education", label: "Studying", value: "PGDM · Business Analytics" },
+    { icon: "work", label: "Currently", value: "Freelance marketing" },
+    { icon: "focus", label: "Focus", value: "Brand & digital marketing" },
+  ],
+  signoff: { script: "Curious by nature.", tag: "Thoughtful by design" },
+  portrait: {
+    src: "/assets/profile-placeholder.jpg",
+    alt: "Illustrated portrait placeholder, ready to replace with a personal photo.",
+    label: "Portrait placeholder",
+    caption: "Creative mind. Strategic thinking.",
+    badge: "Introduction • About me • Hello there • ",
+    location: "Delhi NCR · India",
+  },
+  highlightsHeading: "The work I love",
+} as const;
+
+export const contactContent = {
+  eyebrow: "Let's work together",
+  heading: { lead: "Let's create something meaningful", highlight: "together!" },
+  script: "Good ideas start with a conversation.",
+  cardEyebrow: "A good place to start",
+  cta: "Get in touch",
+  copyLabel: "Copy",
+  copiedLabel: "Copied!",
+  footerTagline: "Designed with creativity & strategy.",
+  footerName: "Abhilasha Malik",
+  copyright: "© Abhilasha Malik 2026",
+  backToTop: "Back to top",
+};
+
 export const contactDetails = {
   email: "abhilashamalik08@gmail.com",
   phone: "+91 8800432806",
   linkedin: "https://www.linkedin.com/in/abhilasha-malik-811b19250/",
   linkedinDisplay: "linkedin.com/in/abhilasha-malik-811b19250",
 } as const;
+
+export const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactDetails.email)}`;
