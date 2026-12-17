@@ -5,8 +5,8 @@ import { caseStudies } from "@/lib/portfolio-data";
 describe("portfolio case studies", () => {
   it("preserves the three supplied project titles", () => {
     expect(caseStudies.map((project) => project.title)).toEqual([
-      "Making mental wellness content more relatable and visible.",
       "Turning useful nutrition content into new conversations.",
+      "Making mental wellness content more relatable and visible.",
       "Helping great work get noticed — and giving customers a reason to enquire.",
     ]);
   });

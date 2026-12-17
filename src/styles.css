@@ -956,7 +956,7 @@
 .hero-stack {
   position: relative;
   width: 100%;
-  aspect-ratio: 11 / 8;
+  aspect-ratio: 16 / 9;
 }
 
 .hero-card {
@@ -1948,6 +1948,154 @@
   display: none;
 }
 
+/* ---------- How I build brand growth (process infographic) ---------- */
+.process-section {
+  padding: 112px 0 124px;
+  background: var(--color-paper);
+}
+
+.process-section .process-frame {
+  margin-top: 52px;
+}
+
+.process-frame {
+  position: relative;
+  padding: 14px;
+  border: 1px solid oklch(0.59 0.08 292 / 16%);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow:
+    0 1px 0 oklch(1 0 0 / 80%) inset,
+    0 36px 70px -38px oklch(0.42 0.1 300 / 45%);
+}
+
+.process-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.process-zoom-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.process-hint {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.process-hint svg {
+  width: 14px;
+  height: 14px;
+}
+
+.process-zoom-trigger:hover .process-hint,
+.process-zoom-trigger:focus-visible .process-hint {
+  opacity: 1;
+  transform: none;
+}
+
+.process-dialog-content {
+  width: calc(100% - 32px);
+  max-width: 1400px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.process-dialog-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.process-dialog-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.process-dialog-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 760px) {
+  .process-section {
+    padding: 84px 0 92px;
+  }
+
+  .process-section .process-frame {
+    margin-top: 32px;
+  }
+
+  .process-frame {
+    padding: 8px;
+    border-radius: 16px;
+  }
+
+  .process-hint {
+    right: 8px;
+    bottom: 8px;
+    padding: 6px 10px;
+    font-size: 11px;
+    opacity: 1;
+    transform: none;
+  }
+
+  .process-dialog-content {
+    width: calc(100% - 16px);
+    padding: 10px;
+  }
+}
+
+/* Portrait phones: show the enlarged graphic turned sideways so it fills the screen. */
+@media (max-width: 760px) and (orientation: portrait) {
+  .process-dialog-content {
+    height: calc(100svh - 24px);
+    max-height: none;
+    padding: 0;
+  }
+
+  .process-dialog-scroll {
+    position: relative;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .process-dialog-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: calc(100svh - 72px);
+    max-width: none;
+    transform: translate(-50%, -50%) rotate(90deg);
+  }
+}
+
 @keyframes expertise-bulb {
   0%,
   100% {
@@ -2046,7 +2194,8 @@
 .project-art-wrap {
   position: relative;
   display: block;
-  min-height: 100%;
+  align-self: center;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   padding: 0;
   border: 0;
@@ -2282,15 +2431,14 @@
 
 .case-dialog-art {
   position: relative;
-  height: 260px;
   overflow: hidden;
   background: var(--color-blush);
 }
 
 .case-dialog-art img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 
 .case-dialog-art > span {
@@ -3820,7 +3968,6 @@
 
   .project-art-wrap {
     min-height: 0;
-    aspect-ratio: 1.4;
   }
 
   .project-copy {
@@ -4004,10 +4151,6 @@
   .contact-glow::before,
   .contact-glow::after {
     width: 320px;
-  }
-
-  .case-dialog-art {
-    height: 185px;
   }
 
   .case-dialog-body {
