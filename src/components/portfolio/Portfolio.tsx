@@ -7,6 +7,7 @@ import { About } from "@/components/portfolio/About";
 import { Contact } from "@/components/portfolio/Contact";
 import { Education } from "@/components/portfolio/Education";
 import { Experience } from "@/components/portfolio/Experience";
+import { BrandProcess } from "@/components/portfolio/BrandProcess";
 import { Expertise } from "@/components/portfolio/Expertise";
 import { Hero } from "@/components/portfolio/Hero";
 import { Projects } from "@/components/portfolio/Projects";
@@ -16,7 +17,7 @@ import { installClickSounds } from "@/lib/click-sound";
 const navigation = [
   { label: "Home", id: "home" },
   { label: "About", id: "about" },
-  { label: "Expertise", id: "expertise" },
+  { label: "Expertise", id: "expertise", sections: ["expertise", "process"] },
   { label: "Projects", id: "projects" },
   { label: "Experience", id: "experience" },
   { label: "Skillset", id: "skills", sections: ["skills", "education"] },
@@ -85,6 +86,7 @@ export function Portfolio() {
         <Hero />
         <About />
         <Expertise />
+        <BrandProcess />
         <Projects />
         <Experience />
         <Skills />

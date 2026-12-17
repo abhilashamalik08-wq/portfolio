@@ -17,45 +17,8 @@ export interface CaseStudy {
 
 export const caseStudies = [
   {
-    id: "mental-wellness",
-    number: "01",
-    theme: "wellness",
-    category: "PROFESSIONAL SERVICES · PSYCHOLOGY · WELLNESS",
-    title: "Making mental wellness content more relatable and visible.",
-    cardDescription:
-      "Helping a psychology professional share specialist knowledge in a way that feels accessible, relevant, and relatable across social platforms.",
-    introduction:
-      "I manage the social media content and digital presence of a psychology professional across Instagram, YouTube, and Facebook. My role is to help make her expertise more visible online and communicate it in a way that feels accessible, relevant, and relatable to the people she wants to reach.",
-    challenge:
-      "Mental wellness is a personal and sometimes sensitive subject. People may be interested in understanding their thoughts, emotions, or relationships, but not every topic or style of communication will feel approachable. The account needs content that respects the professional nature of psychology while speaking to real audience interests, with a consistent presence across more than one platform.",
-    responsibilities: [
-      "Plan content themes and decide what topics should be published next.",
-      "Consider current audience interests, common questions, and subjects people are responding to.",
-      "Manage content publication across Instagram, YouTube, and Facebook.",
-      "Shape content direction so professional knowledge is communicated accessibly and relatably.",
-      "Maintain consistency in messaging and the professional's digital presence.",
-    ],
-    approach: [
-      "Start with the audience.",
-      "Make specialist topics easier to connect with.",
-      "Plan content across platforms.",
-      "Maintain consistency in brand communication.",
-    ],
-    businessPurpose:
-      "Strengthen online visibility, encourage meaningful engagement, and help more people discover the professional's expertise and services.",
-    demonstrates:
-      "Audience-led content planning, multi-platform social media management, professional brand communication, and the ability to make specialist services more approachable through digital content.",
-    services: [
-      "Social Media Strategy",
-      "Content Planning",
-      "Audience Communication",
-      "Multi-platform Publishing",
-    ],
-    artworkPath: "/assets/project-01/cover.svg",
-  },
-  {
     id: "nutrition-wellness",
-    number: "02",
+    number: "01",
     theme: "nutrition",
     category: "HEALTH · NUTRITION · WELLNESS",
     title: "Turning useful nutrition content into new conversations.",
@@ -91,7 +54,44 @@ export const caseStudies = [
       "Paid Social Promotion",
       "Lead-generation Support",
     ],
-    artworkPath: "/assets/project-02/cover.svg",
+    artworkPath: "/assets/project-01/cover.webp",
+  },
+  {
+    id: "mental-wellness",
+    number: "02",
+    theme: "wellness",
+    category: "PROFESSIONAL SERVICES · PSYCHOLOGY · WELLNESS",
+    title: "Making mental wellness content more relatable and visible.",
+    cardDescription:
+      "Helping a psychology professional share specialist knowledge in a way that feels accessible, relevant, and relatable across social platforms.",
+    introduction:
+      "I manage the social media content and digital presence of a psychology professional across Instagram, YouTube, and Facebook. My role is to help make her expertise more visible online and communicate it in a way that feels accessible, relevant, and relatable to the people she wants to reach.",
+    challenge:
+      "Mental wellness is a personal and sometimes sensitive subject. People may be interested in understanding their thoughts, emotions, or relationships, but not every topic or style of communication will feel approachable. The account needs content that respects the professional nature of psychology while speaking to real audience interests, with a consistent presence across more than one platform.",
+    responsibilities: [
+      "Plan content themes and decide what topics should be published next.",
+      "Consider current audience interests, common questions, and subjects people are responding to.",
+      "Manage content publication across Instagram, YouTube, and Facebook.",
+      "Shape content direction so professional knowledge is communicated accessibly and relatably.",
+      "Maintain consistency in messaging and the professional's digital presence.",
+    ],
+    approach: [
+      "Start with the audience.",
+      "Make specialist topics easier to connect with.",
+      "Plan content across platforms.",
+      "Maintain consistency in brand communication.",
+    ],
+    businessPurpose:
+      "Strengthen online visibility, encourage meaningful engagement, and help more people discover the professional's expertise and services.",
+    demonstrates:
+      "Audience-led content planning, multi-platform social media management, professional brand communication, and the ability to make specialist services more approachable through digital content.",
+    services: [
+      "Social Media Strategy",
+      "Content Planning",
+      "Audience Communication",
+      "Multi-platform Publishing",
+    ],
+    artworkPath: "/assets/project-02/cover.webp",
   },
   {
     id: "food-hospitality-gifting",
@@ -130,7 +130,7 @@ export const caseStudies = [
       "Paid Advertising",
       "Enquiry-focused Content",
     ],
-    artworkPath: "/assets/project-03/cover.svg",
+    artworkPath: "/assets/project-03/cover.webp",
   },
 ] as const satisfies readonly CaseStudy[];
 
@@ -148,6 +148,20 @@ export const expertiseContent = {
   heading: { lead: "What I bring to the", highlight: "table." },
   intro:
     "From understanding audiences to executing ideas, I work across the complete marketing journey.",
+} as const;
+
+export const processContent = {
+  eyebrow: "How I work",
+  heading: { lead: "From insight to", highlight: "impact." },
+  intro:
+    "Seven connected steps I manage end to end from understanding the consumer to measurable business results.",
+  image: {
+    src: "/assets/brand-growth-process.webp",
+    alt: "How I build brand growth: consumer insights, brand strategy, content strategy, creative direction, campaign execution, audience growth and business impact — managed end-to-end from strategy to audience growth.",
+    width: 1751,
+    height: 717,
+  },
+  zoomLabel: "Tap to enlarge",
 } as const;
 
 export const expertiseAreas = [
@@ -396,9 +410,9 @@ export const aboutContent = {
   ],
   signoff: { script: "Curious by nature.", tag: "Thoughtful by design" },
   portrait: {
-    src: "/assets/profile-placeholder.jpg",
-    alt: "Illustrated portrait placeholder, ready to replace with a personal photo.",
-    label: "Portrait placeholder",
+    src: "/assets/profile.webp",
+    alt: "Portrait of Abhilasha Malik smiling, wearing a pink blazer.",
+    label: "Abhilasha Malik",
     caption: "Creative mind. Strategic thinking.",
     badge: "Introduction • About me • Hello there • ",
     location: "Delhi NCR · India",

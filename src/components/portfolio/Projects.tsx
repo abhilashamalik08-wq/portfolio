@@ -163,14 +163,14 @@ function ProjectCard({
           <motion.img
             alt=""
             className="project-artwork"
-            height="800"
+            height="900"
             loading="lazy"
             src={project.artworkPath}
             variants={artZoom}
-            width="1100"
+            width="1600"
           />
           <span className="project-number">Project {project.number}</span>
-          <span className="project-art-caption">Creative to come · Visual {project.number}</span>
+
           <span className="project-cursor" aria-hidden="true">
             {projectsContent.hoverLabel} <ArrowUpRight />
           </span>
@@ -234,15 +234,14 @@ function ProjectDialog({
       <DialogContent className="case-dialog-content">
         <div className={`case-dialog-art case-dialog-art-${project.theme}`}>
           <motion.img
-            alt={`Designed image placeholder for ${project.category.toLowerCase()} case study.`}
+            alt={`Case study ${project.number} overview: ${project.category.toLowerCase()}.`}
             animate={{ scale: 1, opacity: 1 }}
-            height="800"
+            height="900"
             initial={{ scale: 1.12, opacity: 0 }}
             src={project.artworkPath}
             transition={{ duration: 0.9, ease }}
-            width="1100"
+            width="1600"
           />
-          <span>Project {project.number} · Case study</span>
         </div>
         <motion.div
           animate="show"

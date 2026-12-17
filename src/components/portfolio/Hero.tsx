@@ -328,7 +328,14 @@ function DeckCard({
       tabIndex={depth === 0 ? 0 : -1}
       transition={transition}
     >
-      <img alt="" className="hero-card-image" height="800" src={src} width="1100" />
+      <img
+        alt=""
+        className="hero-card-image"
+        decoding="async"
+        height="900"
+        src={src}
+        width="1600"
+      />
       <span className="hero-card-meta">
         <span>Case {number}</span>
         <ArrowUpRight aria-hidden="true" />
